@@ -1,0 +1,17 @@
+name: velocimetro_frota
+description: Velocimetro com limite da via
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  geolocator: ^14.0.0
+  http: ^1.2.0
+  path_provider: ^2.1.0
+  permission_handler: ^12.0.0
+  share_plus: ^11.0.0
+  flutter_tts: ^4.2.0
+flutter:
+  uses-material-design: true
